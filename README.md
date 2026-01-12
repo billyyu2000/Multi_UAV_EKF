@@ -28,9 +28,7 @@
 
 ---
 
-## ⚠️ Important Note
-
-Due to laboratory regulations, the structural design and control code for the distributed UAV system cannot be publicly released at this time. This README provides a comprehensive description of the system architecture, methodology, and results. 
+The structural design and control code for the distributed UAV system cannot be publicly released at this time. This README provides a comprehensive description of the system architecture, methodology, and results. 
 
 **For detailed technical discussions or collaboration inquiries, please contact via email.**
 
@@ -489,9 +487,7 @@ Both simulation and physical implementation validate the feasibility of deployin
 
 ## Code and Implementation
 
-### ⚠️ Repository Notice
 
-Due to laboratory policies and ongoing research, the following components **cannot be publicly released**:
 
 1. **Structural Design Files:**
    - CAD models and mechanical design specifications
@@ -556,13 +552,6 @@ Special thanks to all team members, advisors, and laboratory staff who contribut
 
 ---
 
-## License
-
-This project was developed as part of academic research. The documentation, methodology, and results are shared for educational and research purposes.
-
-**For licensing inquiries, collaboration requests, or access to implementation details, please contact via email.**
-
----
 
 ## Project Status
 
@@ -574,9 +563,3 @@ This project was developed as part of academic research. The documentation, meth
 - 🔄 Energy Optimization: In Progress
 - 📋 Dynamic Control Allocation: Planned
 - 📋 Outdoor Flight Testing: Planned
-
----
-
-**Last Updated:** June 2022  
-**Version:** 1.0  
-**Status:** Research Phase Complete - Implementation Details Confidential
