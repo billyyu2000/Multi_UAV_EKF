@@ -1,4 +1,4 @@
-# Multi-UAV Scalable Platform for Heavy Load Transportation
+# Multi-UAV Scalable Platform for Heavy Load Transportation and EKF State Updation and Sensor Fusion
 
 ## Technology Stack
 
